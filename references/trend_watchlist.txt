@@ -1,0 +1,7 @@
+# TikTok-каналы по психологии. Строки с # игнорируются.
+# Добавляй новые аккаунты строкой ниже.
+https://www.tiktok.com/@psych2go
+https://www.tiktok.com/@therapyjeff
+https://www.tiktok.com/@drjulie
+https://www.tiktok.com/@sikowithit
+https://www.tiktok.com/@nedratawwab

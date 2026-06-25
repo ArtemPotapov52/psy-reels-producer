@@ -1,0 +1,9 @@
+# Instagram-аккаунты по психологии для радара. Строки с # игнорируются.
+# Формат: @username (без https://)
+# Добавляй русскоязычные аккаунты ниже по мере нахождения.
+@psych2go
+@the.holistic.psychologist
+@therapyforblackgirls
+@nedratawwab
+# --- русскоязычные (добавь найденные) ---
+# @example_psiholog
